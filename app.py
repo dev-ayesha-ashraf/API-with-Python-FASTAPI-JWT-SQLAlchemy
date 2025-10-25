@@ -5,8 +5,10 @@ import sqlalchemy.orm as orm
 import fastapi.security as security
 from sqlalchemy.util import await_only
 from fastapi.middleware.cors import CORSMiddleware
-from python_backend import schemas, services , models
-from python_backend.database import engine
+import schemas as schemas
+import services as services
+import models as models
+from database import engine
 from typing import List
 
 app = fastapi.FastAPI()

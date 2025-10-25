@@ -2,7 +2,9 @@ import sqlalchemy.orm as orm
 import fastapi as fastapi
 import passlib.hash as _hash
 from fastapi.security import OAuth2PasswordBearer
-from python_backend import schemas, database , models
+import schemas as schemas
+import database as database
+import models as models
 import email_validator as email_validator
 import jwt as jwt_
 import fastapi.security as securtiy

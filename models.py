@@ -2,7 +2,7 @@ import datetime
 import sqlalchemy as sqlalchemy
 import sqlalchemy.orm as orm
 from passlib.hash import bcrypt
-from python_backend.database import Base
+from database import Base
 
 
 class UserModel(Base):
